@@ -1,0 +1,117 @@
+🤖 MẠNH BOT V4.2 — 96 lệnh
+
+HỆ THỐNG
+/menu — Danh sách lệnh
+/ping — Kiểm tra bot
+/status — Trạng thái
+/uptime — Thời gian chạy
+/id — UID và ID nhóm
+/time — Giờ Việt Nam
+
+GIẢI TRÍ
+/roll — Tung xúc xắc
+/coin — Tung đồng xu
+/rps — Oẳn tù tì: /rps kéo
+/choose — Chọn ngẫu nhiên: /choose A | B
+/quiz — Đố vui
+/answer — Trả lời câu đố: /answer đáp án
+
+NHÓM
+/info — Thông tin thành viên: /info [UID]
+/group — Thông tin nhóm
+/rank — Số tin nhắn của bạn
+/top — Bảng xếp hạng tương tác
+/tagall — Liệt kê thành viên (mô phỏng tag)
+/rules — Xem nội quy
+/setrules — Đổi nội quy (admin)
+
+TIỆN ÍCH
+/calc — Tính toán: /calc 12*3
+/note — Lưu ghi chú: /note nội dung
+/notes — Xem ghi chú nhóm
+/delnote — Xóa ghi chú: /delnote 1 (chủ ghi chú/admin)
+/help — Cách chạy và giới hạn demo
+
+ĐIỂM VÀ GAME
+/profile — Hồ sơ và XP
+/daily — Nhận 50 XP mỗi ngày
+/leaderboard — Top XP nhóm
+/guess — Bắt đầu đoán số 1-20
+/number — Đoán số: /number 10
+/math — Thử thách tính nhẩm
+/joke — Truyện cười
+/8ball — Bói vui: /8ball câu hỏi
+/reverse — Đảo chữ
+
+BÌNH CHỌN VÀ BẢO VỆ NHÓM
+/poll — Tạo bình chọn: /poll Câu hỏi | A | B
+/vote — Bình chọn: /vote 1
+/results — Xem kết quả
+/closepoll — Đóng bình chọn
+/warn — Cảnh cáo: /warn UID lý do
+/warnings — Xem cảnh cáo: /warnings [UID]
+/clearwarn — Xóa cảnh cáo: /clearwarn UID
+/antispam — Bật/tắt giới hạn lệnh: /antispam on hoặc off
+/welcome — Đặt lời chào: /welcome nội dung hoặc off
+
+KINH TẾ & VẬT PHẨM
+/balance — Số dư coin
+/work — Đi làm kiếm coin
+/fish — Câu cá
+/mine — Đào quặng
+/farm — Gieo hạt
+/harvest — Thu hoạch
+/shop — Cửa hàng
+/buy — /buy rod [số lượng]
+/sell — /sell fish [số lượng]
+/inventory — Túi đồ
+/gift — /gift UID số coin
+/rich — Top coin
+/quest — Nhiệm vụ ngày
+/claim — Nhận thưởng nhiệm vụ
+/streak — Chuỗi nhận thưởng
+/achievements — Thành tựu
+/craft — /craft badge (3 ore + 1 gem)
+
+GAME MỚI
+/word — Đoán từ xáo trộn
+/wordanswer — /wordanswer đáp án
+/dice — /dice 2d6
+/flip — /flip văn bản
+/fact — Sự thật thú vị
+/quote — Câu nói vui
+/luck — Điểm may mắn vui
+
+TIỆN ÍCH MỚI
+/todo — /todo việc cần làm
+/todos — Danh sách việc
+/done — /done ID
+/deltodo — /deltodo ID
+/length — Đếm ký tự và từ
+/upper — Viết hoa
+/lower — Viết thường
+/base64 — Mã hóa Base64
+/unbase64 — Giải mã Base64
+/hash — SHA-256
+/uuid — Tạo UUID
+/random — /random min max
+/convert — /convert 100 cm m
+/countdown — /countdown YYYY-MM-DD
+/search — Tìm kiếm web (link)
+/yt — Mở link hoặc tìm YouTube
+/play — Gửi nhạc trong thư viện hoặc link YouTube
+/tracks — Danh sách nhạc có sẵn
+/music — Mở link hoặc tìm nhạc
+/tiktok — Tìm TikTok (link)
+/wiki — Tìm Wikipedia (link)
+
+QUẢN TRỊ & AI
+/settings — Cấu hình nhóm
+/disable — /disable tên lệnh
+/enable — /enable tên lệnh
+/mute — /mute UID (chặn dùng bot)
+/unmute — /unmute UID
+/muted — Danh sách bị chặn dùng bot
+/goodbye — Lời chào khi rời nhóm
+/kick — /kick UID (cần host hỗ trợ)
+/ai — /ai on|off (admin); /ai câu hỏi
