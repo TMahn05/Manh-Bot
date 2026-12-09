@@ -1,0 +1,17 @@
+node_modules/
+appstate.json
+.env
+*.log
+data-live-*.json
+manh-bot-data.json
+
+# Local credentials and runtime state
+.android-token
+android-data.json
+cookies.json
+appstate*.json
+.env.*
+!.env.example
+*.pem
+*.key
+*.bak
